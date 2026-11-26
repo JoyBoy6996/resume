@@ -1,191 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shivakrishna Reddy Japa - Resume</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc; /* slate-50 */
-        }
-        .section-title {
-            border-bottom: 2px solid #e2e8f0; /* slate-200 */
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.5rem;
-        }
-        .card {
-            background-color: white;
-            border-radius: 0.75rem;
-            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-        }
-        .tag {
-            background-color: #eef2ff; /* indigo-100 */
-            color: #4338ca; /* indigo-700 */
-            font-weight: 500;
-            padding: 0.25rem 0.75rem;
-            border-radius: 9999px;
-            font-size: 0.875rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090d" />
+  <meta name="description" content="Shivakrishna Reddy Japa — Software Engineer building backend systems, APIs and intelligent applications." />
+  <title>Shivakrishna Reddy Japa — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.166.1/build/three.module.js"}}
+  </script>
 </head>
-<body class="text-slate-700">
+<body>
+  <div class="noise"></div>
+  <div class="progress" id="progress"></div>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SHIVAKRISHNA<span> / ENGINEER</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i></i><i></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#journey">Journey</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
 
-    <!-- Container -->
-    <div class="container mx-auto max-w-5xl p-4 sm:p-6 lg:p-8">
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> AVAILABLE FOR OPPORTUNITIES <span class="eyebrow-line"></span> HYDERABAD, INDIA</div>
+        <h1>Building digital<br><span class="muted">things that</span><br><span class="gradient-text">make an impact.</span></h1>
+        <p class="hero-desc">I'm <strong>Shivakrishna Reddy Japa</strong> — a software engineer focused on backend development, APIs and intelligent applications. I turn ideas into useful, reliable software.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="btn btn-ghost" href="./assets/Shivakrishna_Resume.pdf" download>Download résumé <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span><b>01</b> / INTRODUCTION</span><span>SCROLL TO EXPLORE <span class="scroll-arrow">↓</span></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div id="webgl" aria-label="Interactive 3D animated object"></div>
+        <div class="visual-label label-top"><span>CORE / 01</span><b>CREATIVE ENGINEERING</b></div>
+        <div class="visual-label label-bottom"><span>3D INTERACTIVE OBJECT</span><b>DESIGN × TECHNOLOGY</b></div>
+        <div class="floating-tag tag-python"><span class="tag-dot"></span> PYTHON</div>
+        <div class="floating-tag tag-api"><span class="tag-dot"></span> REST APIs</div>
+        <div class="crosshair crosshair-a">+</div><div class="crosshair crosshair-b">+</div>
+      </div>
+      <div class="hero-bottom-line"><span>SCROLL DOWN</span><span class="line"></span><span>01 — 05</span></div>
+    </section>
 
-        <!-- Header Section -->
-        <header class="flex flex-col sm:flex-row justify-between sm:items-start mb-12">
-            <div>
-                <h1 class="text-4xl md:text-5xl font-bold text-slate-800">Shivakrishna Reddy Japa</h1>
-                <p class="text-xl text-slate-500 mt-2">Computer Science Engineering Student</p>
-                <a href="Shivakrishna_Reddy_Japa_Resume.pdf" download="Shivakrishna_Reddy_Japa_Resume.pdf" class="mt-6 inline-flex items-center bg-indigo-600 text-white font-semibold py-2 px-5 rounded-lg hover:bg-indigo-700 transition-colors shadow-sm">
-                    <span>Download Resume</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 h-5 w-5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                </a>
-            </div>
-            <div class="mt-6 sm:mt-0 text-left sm:text-right space-y-2">
-                <a href="mailto:shivakrishnareddyjapa@gmail.com" class="flex items-center sm:justify-end text-slate-600 hover:text-indigo-600">
-                    <span>shivakrishnareddyjapa@gmail.com</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-                </a>
-                <a href="tel:+91-9908167660" class="flex items-center sm:justify-end text-slate-600 hover:text-indigo-600">
-                    <span>+91-9908167660</span>
-                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/shivakrishnareddyjapa" target="_blank" rel="noopener noreferrer" class="flex items-center sm:justify-end text-slate-600 hover:text-indigo-600">
-                    <span>linkedin.com/in/shivakrishnareddyjapa</span>
-                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                </a>
-            </div>
-        </header>
+    <section class="ticker" aria-label="Areas of focus"><div class="ticker-track">
+      <span>BACKEND DEVELOPMENT</span><b>✳</b><span>PYTHON</span><b>✳</b><span>REST API DESIGN</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>AI-ASSISTED ENGINEERING</span><b>✳</b>
+      <span>BACKEND DEVELOPMENT</span><b>✳</b><span>PYTHON</span><b>✳</b><span>REST API DESIGN</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>AI-ASSISTED ENGINEERING</span><b>✳</b>
+    </div></section>
 
-        <!-- Main Content -->
-        <main class="space-y-12">
+    <section class="section container about" id="about">
+      <div class="section-kicker"><span>01</span> / A LITTLE ABOUT ME</div>
+      <div class="about-grid">
+        <h2>Curious by nature.<br><span class="muted">Engineer by choice.</span></h2>
+        <div class="about-content">
+          <p class="large-copy">I enjoy understanding how systems work beneath the surface — then building solutions that are clear, practical and dependable.</p>
+          <p>My work centers on Python, Django and REST APIs, with a growing interest in AI-powered systems. I value clean implementation, thoughtful problem-solving and learning through building.</p>
+          <div class="stat-row"><div><strong>02<span>+</span></strong><small>FEATURED PROJECTS</small></div><div><strong>2026</strong><small>GRADUATION YEAR</small></div><div><strong>7.0</strong><small>CGPA</small></div></div>
+        </div>
+      </div>
+    </section>
 
-            <!-- Education Section -->
-            <section>
-                <h2 class="text-2xl font-bold text-slate-800 section-title">Education</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div class="card p-6">
-                        <p class="text-slate-500">2022 - 2026</p>
-                        <h3 class="font-bold text-lg text-slate-800 mt-1">Malla Reddy Institute of Technology and Science</h3>
-                        <p class="mt-1">Bachelor of Technology in Computer Science Engineering</p>
-                        <p class="text-slate-500 text-sm mt-1">Hyderabad</p>
-                    </div>
-                    <div class="card p-6">
-                        <p class="text-slate-500">2020 - 2022</p>
-                        <h3 class="font-bold text-lg text-slate-800 mt-1">Alphores Junior College</h3>
-                        <p class="mt-1">Intermediate - MPC (66%)</p>
-                        <p class="text-slate-500 text-sm mt-1">Karimnagar</p>
-                    </div>
-                    <div class="card p-6">
-                        <p class="text-slate-500">2016 - 2020</p>
-                        <h3 class="font-bold text-lg text-slate-800 mt-1">Sri Saraswathi High School</h3>
-                        <p class="mt-1">SSC 10th (93%)</p>
-                        <p class="text-slate-500 text-sm mt-1">Thangallapally, Sircilla</p>
-                    </div>
-                </div>
-            </section>
+    <section class="section container" id="skills">
+      <div class="section-heading"><div class="section-kicker"><span>02</span> / MY TOOLKIT</div><h2>Skills that bring<br><span class="muted">ideas to life.</span></h2><p>A practical toolkit for building, testing and shipping software.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-top"><span>01 / FOUNDATION</span><span class="skill-icon">⌘</span></div><h3>Programming</h3><p>Writing structured logic and solving problems with a focus on clarity.</p><div class="chips"><span>Python</span><span>DSA</span><span>OOP</span></div></article>
+        <article class="skill-card"><div class="skill-top"><span>02 / SERVER</span><span class="skill-icon">⌁</span></div><h3>Backend & APIs</h3><p>Building server-side applications, API endpoints and application workflows.</p><div class="chips"><span>Django</span><span>DRF</span><span>REST APIs</span></div></article>
+        <article class="skill-card"><div class="skill-top"><span>03 / DATA</span><span class="skill-icon">◫</span></div><h3>Web & Database</h3><p>Connecting application logic with interfaces and persistent data.</p><div class="chips"><span>SQL</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><div class="skill-top"><span>04 / WORKFLOW</span><span class="skill-icon">↗</span></div><h3>Tools & Engineering</h3><p>Testing, version control, debugging and AI-assisted development.</p><div class="chips"><span>Git</span><span>GitHub</span><span>Postman</span><span>VS Code</span><span>Linux</span></div></article>
+      </div>
+      <div class="tools-strip"><span>ALSO EXPLORING</span><div>Prompt Engineering <i>·</i> Automation <i>·</i> Responsible AI <i>·</i> Gemini <i>·</i> Claude</div></div>
+    </section>
 
-            <!-- Projects Section -->
-            <section>
-                <h2 class="text-2xl font-bold text-slate-800 section-title">Projects</h2>
-                <div class="space-y-8">
-                    <div class="card p-6">
-                        <div class="flex flex-col sm:flex-row justify-between sm:items-center">
-                            <h3 class="font-bold text-lg text-slate-800">Military Rental Equipment System</h3>
-                            <p class="text-slate-500 text-sm mt-1 sm:mt-0">June 2024</p>
-                        </div>
-                        <p class="mt-2 text-slate-600">A web-based application designed to streamline the process of renting, managing, and tracking military equipment. The system aims to provide a secure, efficient, and automated solution for handling various military assets such as vehicles, weapons, communication devices, and protective gear.</p>
-                        <div class="mt-4">
-                            <span class="tag">Java</span>
-                        </div>
-                    </div>
-                    <div class="card p-6">
-                         <div class="flex flex-col sm:flex-row justify-between sm:items-center">
-                            <h3 class="font-bold text-lg text-slate-800">Classification of Online Toxic Comments</h3>
-                            <p class="text-slate-500 text-sm mt-1 sm:mt-0">March 2025</p>
-                        </div>
-                        <p class="mt-2 text-slate-600">Developed a predictive model to classify toxic comments using basic filtering techniques, keyword-based approaches, and rule-based systems.</p>
-                        <div class="mt-4">
-                            <span class="tag">Python</span>
-                            <span class="tag">Machine Learning</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-heading work-heading"><div><div class="section-kicker"><span>03</span> / SELECTED WORK</div><h2>Ideas turned into<br><span class="muted">working systems.</span></h2></div><p>A selection of projects exploring backend workflows, AI and practical problem-solving.</p></div>
+        <article class="project-card project-one">
+          <div class="project-visual surveillance"><div class="scan-grid"></div><div class="scan-frame"><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span><div class="scan-circle"></div><div class="scan-cross">+</div><div class="scan-status">LIVE ANALYSIS <i></i></div><div class="scan-coord">CAM_01 / 24.XXXX° N</div></div><div class="visual-index">PROJECT / 01</div></div>
+          <div class="project-info"><div class="project-type">AI · COMPUTER VISION · PYTHON</div><h3>Campus Guard<span> — AI Surveillance System</span></h3><p>A video-based surveillance concept using a Temporal Segment Transformer model to process live feeds and flag potential security threats. The pipeline was optimized for low-latency inference under continuous monitoring conditions.</p><div class="project-stack"><span>Python</span><span>Temporal Segment Transformer</span><span>Deep Learning</span></div><a class="text-link" href="https://github.com/JoyBoy6996" target="_blank" rel="noreferrer">Explore on GitHub <span>↗</span></a></div>
+        </article>
+        <article class="project-card project-two">
+          <div class="project-visual rental"><div class="rental-window"><div class="window-bar"><span></span><span></span><span></span><small>RENTAL / CONTROL PANEL</small></div><div class="dashboard"><div class="dash-side"><b>MR</b><i></i><i></i><i></i><i></i></div><div class="dash-main"><div class="dash-title">Equipment overview <small>MANAGEMENT SYSTEM</small></div><div class="dash-stats"><div><small>AVAILABLE</small><b>128</b></div><div><small>ON RENT</small><b>064</b></div><div><small>REQUESTS</small><b>012</b></div></div><div class="dash-chart"><div class="chart-bars"><i style="height:36%"></i><i style="height:55%"></i><i style="height:43%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:91%"></i><i style="height:70%"></i><i style="height:100%"></i></div></div></div></div></div><div class="visual-index">PROJECT / 02</div></div>
+          <div class="project-info"><div class="project-type">FULL-STACK WEB · DJANGO</div><h3>Military Equipment<br><span>Rental System</span></h3><p>A role-based rental management platform for Admin, Storekeeper and End User workflows. Includes inventory CRUD, requisition approvals, automated billing, a daily/weekly pricing engine and ORM-based analytical reports.</p><div class="project-stack"><span>Django 5.x</span><span>SQLite</span><span>Bootstrap 5</span><span>RBAC</span></div><a class="text-link" href="https://github.com/JoyBoy6996" target="_blank" rel="noreferrer">Explore on GitHub <span>↗</span></a></div>
+        </article>
+      </div>
+    </section>
 
-            <!-- Technical Skills Section -->
-            <section>
-                <h2 class="text-2xl font-bold text-slate-800 section-title">Technical Skills</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
-                    <div>
-                        <h3 class="font-semibold text-lg text-slate-800 mb-2">Languages & Databases</h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tag">Java</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">SQL</span>
-                        </div>
-                    </div>
-                    <div>
-                        <h3 class="font-semibold text-lg text-slate-800 mb-2">Data Visualization</h3>
-                        <div class="flex flex-wrap gap-2">
-                             <span class="tag">Matplotlib</span><span class="tag">Power BI</span><span class="tag">Tableau</span>
-                        </div>
-                    </div>
-                     <div>
-                        <h3 class="font-semibold text-lg text-slate-800 mb-2">Technologies & Frameworks</h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tag">Linux</span><span class="tag">GitHub</span><span class="tag">ReactJS</span><span class="tag">SpringBoot</span>
-                        </div>
-                    </div>
-                    <div>
-                        <h3 class="font-semibold text-lg text-slate-800 mb-2">Developer Tools</h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="tag">VS Code</span><span class="tag">Git</span><span class="tag">PyCharm</span><span class="tag">Jupyter</span><span class="tag">Google Colab</span>
-                        </div>
-                    </div>
-                    <div>
-                        <h3 class="font-semibold text-lg text-slate-800 mb-2">Operating Systems</h3>
-                         <div class="flex flex-wrap gap-2">
-                            <span class="tag">Windows</span><span class="tag">Linux</span>
-                        </div>
-                    </div>
-                     <div>
-                        <h3 class="font-semibold text-lg text-slate-800 mb-2">Machine Learning</h3>
-                        <p class="text-slate-600">Proficient in supervised and unsupervised learning and model evaluation.</p>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- Professional Skills Section -->
-            <section>
-                <h2 class="text-2xl font-bold text-slate-800 section-title">Professional Skills</h2>
-                 <div class="flex flex-wrap gap-3">
-                    <span class="tag bg-green-100 text-green-800">Problem Solving</span>
-                    <span class="tag bg-green-100 text-green-800">Communication Skills</span>
-                    <span class="tag bg-green-100 text-green-800">Critical Thinking</span>
-                    <span class="tag bg-green-100 text-green-800">Creativity and Innovation</span>
-                    <span class="tag bg-green-100 text-green-800">Analytical Thinking</span>
-                </div>
-            </section>
+    <section class="section container journey" id="journey">
+      <div class="section-kicker"><span>04</span> / THE JOURNEY</div>
+      <div class="journey-grid"><h2>Learning.<br><span class="muted">Building.</span><br>Growing.</h2><div class="timeline">
+        <div class="timeline-item"><span class="timeline-date">2026 — PRESENT</span><div><h3>Junior Backend Developer <span class="timeline-place">/ Infosys</span></h3><p>Backend development with Python and Django, contributing to internal projects and feature development.</p></div><i></i></div>
+        <div class="timeline-item"><span class="timeline-date">2022 — 2026</span><div><h3>B.Tech — Computer Science & Engineering</h3><p>Malla Reddy Engineering College, Hyderabad, Telangana. CGPA: 7.0.</p></div><i></i></div>
+        <div class="timeline-item"><span class="timeline-date">ONGOING</span><div><h3>Continuous learning</h3><p>Exploring backend engineering, API design, AI applications and practical software development.</p></div><i></i></div>
+      </div></div>
+    </section>
 
-        </main>
-        
-        <!-- Footer -->
-        <footer class="text-center mt-12 py-6 border-t border-slate-200">
-            <p class="text-slate-500">&copy; 2025 Shivakrishna Reddy Japa. All Rights Reserved.</p>
-        </footer>
-
-    </div>
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div class="section-kicker"><span>05</span> / WHAT'S NEXT?</div><h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2><p>I'm open to meaningful opportunities, collaborations and conversations about technology.</p><a class="contact-email" href="mailto:shivakrishnareddyjapa@gmail.com">shivakrishnareddyjapa@gmail.com <span>↗</span></a><div class="contact-bottom"><div><a href="https://github.com/JoyBoy6996" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/shivakrishnareddyjapa" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="tel:+919908167660">PHONE ↗</a></div><span>HYDERABAD, INDIA · IST</span></div></div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span></a><span>DESIGNED & BUILT WITH INTENTION.</span><span>© <b id="year"></b> SHIVAKRISHNA REDDY JAPA</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script type="module" src="./main.js"></script>
 </body>
 </html>
-
